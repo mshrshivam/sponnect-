@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1600" height="900" viewBox="0 0 1600 900" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="g1" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#0369a1" />
+      <stop offset="50%" stop-color="#06b6d4" />
+      <stop offset="100%" stop-color="#34d399" />
+    </linearGradient>
+    <linearGradient id="g2" x1="0" x2="1">
+      <stop offset="0%" stop-color="#083344" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#021025" stop-opacity="0.7" />
+    </linearGradient>
+  </defs>
+
+  <!-- sky background -->
+  <rect width="1600" height="900" fill="url(#g1)" />
+
+  <!-- distant mountains -->
+  <g transform="translate(0,250)">
+    <path d="M0,400 L220,200 L420,360 L620,160 L820,320 L1020,140 L1220,300 L1420,170 L1600,380 L1600,900 L0,900 Z" fill="#083344" fill-opacity="0.15" />
+    <path d="M0,450 L240,250 L480,420 L720,210 L960,420 L1200,230 L1440,440 L1600,320 L1600,900 L0,900 Z" fill="#021025" fill-opacity="0.12" />
+  </g>
+
+  <!-- midground hills -->
+  <g transform="translate(0,350)">
+    <path d="M0,400 C200,200 400,200 600,360 C800,520 1000,260 1200,360 C1400,460 1600,200 1600,200 L1600,900 L0,900 Z" fill="#036d6a" opacity="0.9" />
+    <path d="M0,420 C220,300 420,300 640,420 C860,540 1080,320 1320,420 C1540,510 1600,300 1600,300 L1600,900 L0,900 Z" fill="#048985" opacity="0.6" />
+  </g>
+
+  <!-- foreground water / valley -->
+  <g transform="translate(0,540)">
+    <path d="M0,200 C400,120 800,260 1200,140 C1400,90 1600,180 1600,180 L1600,900 L0,900 Z" fill="#012332" opacity="0.7" />
+    <path d="M0,220 C350,180 750,300 1200,200 C1500,130 1600,200 1600,200 L1600,900 L0,900 Z" fill="#002b3a" opacity="0.6" />
+  </g>
+
+  <!-- sun -->
+  <circle cx="1300" cy="140" r="80" fill="#fff3bf" opacity="0.95" />
+
+  <!-- subtle overlay -->
+  <rect width="1600" height="900" fill="url(#g2)" />
+
+  <!-- decorative compass icon -->
+  <g transform="translate(80,620)">
+    <circle cx="0" cy="0" r="60" fill="#ffffff" opacity="0.06" />
+    <path d="M-8,-12 L8,0 L-8,12 L-6,0 Z" fill="#fff" opacity="0.9" transform="translate(0,-6) rotate(20)" />
+    <circle cx="0" cy="0" r="2" fill="#fff" opacity="0.9" />
+  </g>
+
+  <!-- text plate -->
+  <g transform="translate(100,160)">
+    <rect x="0" y="0" width="520" height="120" rx="10" fill="#ffffff" opacity="0.06" />
+    <text x="24" y="46" font-family="Inter, Arial, sans-serif" font-size="28" fill="#e6f9ff" opacity="0.95">Sponnect Exploration</text>
+    <text x="24" y="86" font-family="Inter, Arial, sans-serif" font-size="14" fill="#cffafe" opacity="0.8">Curated slow travel & meaningful journeys</text>
+  </g>
+
+</svg>

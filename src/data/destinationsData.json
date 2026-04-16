@@ -1,0 +1,223 @@
+[
+  {
+    "id": "majestic-himalayas",
+    "slug": "majestic-himalayas",
+    "name": "SM Himachal Backpacking",
+    "location": "Delhi – Delhi",
+    "duration": "5 Days / 4 Nights",
+    "tagline": "Snow peaks, pine forests, and winding rivers.",
+    "shortDescription": "A soul-soothing journey through the Himalayan valleys with scenic drives, local culture, and cozy mountain stays.",
+    "description": "Experience the magic of the Himalayas with serene valleys, crystal-clear rivers, and snow-capped peaks. This curated escape blends adventure and relaxation with guided hikes, local market visits, and slow evenings around the bonfire.",
+    "highlights": [
+      "Best Time: October to March",
+      "Theme: mountains, himalayas, snow, valley",
+      "Trip Duration: 5 Days 4 Nights",
+      "Pickup & Drop: Delhi – Delhi",
+      "Trip Category: Backpacking Trips",
+      "Activities Included: Stay, Bonfire, Transfers, Meals, Trekking, River Rafting",
+      "Starting Price: ₹17,000",
+      "Pricing Note: Per Person on Quad Sharing Occupancy"
+    ],
+    "tripDuration": "5 Days 4 Nights",
+    "pickupDrop": "Delhi – Delhi",
+    "tripCategory": "Backpacking Trips",
+    "activitiesIncluded": [
+      "Stay",
+      "Bonfire",
+      "Transfers",
+      "Meals",
+      "Trekking",
+      "River Rafting"
+    ],
+    "startingPrice": "₹17,000",
+    "pricingNote": "Per Person on Quad Sharing Occupancy",
+    "priceSummary": {
+      "occupancyOptions": [
+        "Quad (₹17,000 per person)",
+        "Triple",
+        "Double"
+      ],
+      "quadOccupancyPrice": "₹17,000 Per Person"
+    },
+    "buttons": [
+      "Whatsapp",
+      "Get PDF Itinerary",
+      "Send Query Here"
+    ],
+    "image": "/destinations/majestic-himalayas.jpg",
+    "about": "Experience the magic of the Himalayas with serene valleys, crystal-clear rivers, and snow-capped peaks. This curated escape blends adventure and relaxation with guided hikes, local market visits, and slow evenings around the bonfire."
+  },
+  {
+    "id": "desert-dunes-rajasthan",
+    "slug": "desert-dunes-rajasthan",
+    "name": "Rajasthan Explorer - Jaipur Udaipur Jodhpur Jaisalmer",
+    "location": "Rajasthan",
+    "duration": "8 Days 7 Nights",
+    "tagline": "Golden sands, starry skies, royal stories.",
+    "shortDescription": "Ride into the dunes, camp under a million stars, and relive the opulence of Rajasthan’s royal heritage.",
+    "description": "Jaisalmer is the golden gateway to the Thar Desert. This experience includes a camel safari, desert camping, cultural performances, and a walk through the living fort that still echoes tales of the past.",
+    "highlights": [
+      "Best Time: November to February",
+      "Theme: desert, dunes, rajasthan, sunset",
+      "Trip Duration: 8 Days 7 Nights",
+      "Pickup & Drop: Jaipur – Jaipur",
+      "Trip Category: Backpacking Trips",
+      "Activities Included: Stay, Transfers, Camping, Meals, Explorations",
+      "Starting Price: ₹24,000",
+      "Pricing Note: Per Person on Triple Sharing Occupancy",
+      "Price Summary: Triple (₹28,000 original, ₹24,000 discounted), Double",
+      "Overview: Embark on a magical journey through the royal land of Rajasthan with our Rajasthan Explorer Tour Package. Cover Jaipur, Jodhpur, Udaipur, and Jaisalmer, blending history, culture, architecture, lakes, and deserts.",
+      "Day 1: Jaipur Arrival | Local Exploration",
+      "Day 2: Drive to Udaipur | Explore Kishangarh & Statue of Belief",
+      "Day 3: Udaipur Local Exploration | Old City Vibes",
+      "Day 4: Udaipur to Jodhpur | Kumbhalgarh Fort | Jodhpur Arrival",
+      "Day 5: Jodhpur Local Exploration | Historical Marvels",
+      "Day 6: Jodhpur to Jaisalmer | Thar Desert Diaries",
+      "Day 7: Rajasthan’s Golden City | Depart for Jaipur",
+      "Day 8: Reach Jaipur | Trip Ends"
+    ],
+    "tripDuration": "8 Days 7 Nights",
+    "pickupDrop": "Jaipur – Jaipur",
+    "tripCategory": "Backpacking Trips",
+    "activitiesIncluded": [
+      "Stay",
+      "Transfers",
+      "Camping",
+      "Meals",
+      "Explorations"
+    ],
+    "startingPrice": "₹24,000",
+    "originalPrice": "₹28,000",
+    "discountText": "₹24,000 (after ₹4,000 off)",
+    "pricingNote": "Per Person on Triple Sharing Occupancy",
+    "priceSummary": {
+      "occupancyOptions": [
+        "Triple",
+        "Double"
+      ],
+      "tripleOccupancyPriceOriginal": "₹28,000",
+      "tripleOccupancyPriceDiscounted": "₹24,000 per person"
+    },
+    "buttons": [
+      "Book Now",
+      "Whatsapp",
+      "Get PDF Itinerary",
+      "Send Query Here"
+    ],
+    "overview": "Embark on a magical journey through the royal land of Rajasthan with our Rajasthan Explorer Tour Package. Cover Jaipur, Jodhpur, Udaipur, and Jaisalmer, blending history, culture, architecture, lakes, and deserts.",
+    "image": "/destinations/desert-dunes-rajasthan.jpg",
+    "about": "Jaisalmer is the golden gateway to the Thar Desert. This experience includes a camel safari, desert camping, cultural performances, and a walk through the living fort that still echoes tales of the past."
+  },
+  {
+    "id": "backwaters-kerala-retreat",
+    "slug": "backwaters-kerala-retreat",
+    "name": "Kerala Deep Sea Exploration",
+    "location": "Alleppey, Kerala",
+    "duration": "5 Days / 4 Nights",
+    "tagline": "Lush lagoons, coconut trees, and slow waters.",
+    "shortDescription": "Unwind on a traditional houseboat, drift through emerald canals, and savour the flavours of coastal Kerala.",
+    "description": "Kerala’s backwaters are a tranquil web of canals and lakes. Stay in a private houseboat, watch village life glide by, and indulge in freshly cooked seafood while the sun melts into the horizon.",
+    "highlights": [
+      "NY Kerala Backpacking 4N5D",
+      "Trip Duration: 5 Days / 4 Nights",
+      "Pickup & Drop: Kochi-Kochi",
+      "Trip Category: Backpacking Trips",
+      "Inclusions: Stay, Transfers, Meals, Explorations, New Year Celebrations",
+      "Overview: Discover the lush beauty of Kerala with Go4Explore covering Munnar, Alleppey, Thekkady and Kochi.",
+      "Day 1: Arrival at Kochi & Drive to Munnar with visits to Athirapalli, Valara & Cheeyappara waterfalls.",
+      "Day 2: Munnar Local Sightseeing",
+      "Day 3: Drive from Munnar to Thekkady",
+      "Day 4: Drive from Thekkady to Alleppey",
+      "Day 5: Drive from Alleppey to Kochi | Trip Ends",
+      "Inclusions include: Accommodation, Transport, 6 Meals, Houseboat Stay, Airport Pickup & Drop.",
+      "Exclusions include: Personal expenses, entry fees, optional activities, weather/road issues, GST.",
+      "Things to Pack: Rucksack, shoes, clothing, toiletries, medication, IDs, power bank, sunglasses, snacks, water bottle.",
+      "Starting Price: ₹22,000",
+      "Pricing Note: ₹25,000 → ₹22,000 Per Person"
+    ],
+    "bestTime": "September to March",
+    "theme": "backwaters, kerala, water, palm trees",
+    "image": "/destinations/backwaters-kerala-retreat.jpg",
+    "about": "Kerala’s backwaters are a tranquil web of canals and lakes. Stay in a private houseboat, watch village life glide by, and indulge in freshly cooked seafood while the sun melts into the horizon."
+  },
+  {
+    "id": "vietnam-short-long-explorations",
+    "slug": "vietnam-short-long-explorations",
+    "name": "Vietnam Short & Long Explorations",
+    "location": "Hanoi, Ho Chi Minh, Da Nang, Hoi An",
+    "duration": "7 Days / 6 Nights",
+    "tagline": "Mountains, emerald waters, limestone cliffs & vibrant culture.",
+    "shortDescription": "A complete Vietnam experience covering Hanoi, Halong Bay, Hoi An, Da Nang & Ho Chi Minh City.",
+    "description": "Vietnam is blessed with mountains, emerald-green valleys, limestone karsts, rice terraces and buzzing cities. This all–inclusive package covers Halong Bay cruise, Mekong Delta, Golden Bridge, Hoi An, Sapa vibes, and Vietnam’s rich culture from north to south.",
+    "highlights": [
+      "Day 1: Arrival in Hanoi + Old Quarter Nightlife Walk",
+      "Day 2: Halong Bay Cruise + Kayaking + Caves",
+      "Day 3: Fly to Da Nang + Dragon Bridge Show",
+      "Day 4: Ba Na Hills + Golden Hand Bridge",
+      "Day 5: Hoi An Heritage Walk + Lantern Streets",
+      "Day 6: Fly to Ho Chi Minh + Cu Chi Tunnels OR Mekong Delta Coconut Island",
+      "Day 7: Departure from Ho Chi Minh City",
+      "Starting Price: ₹79,999",
+      "Pricing Note: Per Person on Double Sharing Occupancy"
+    ],
+    "bestTime": "September to April",
+    "theme": "nature, mountains, cruise, culture, international",
+    "image": "/destinations/vietnam-short-long-explorations.jpg",
+    "startingPrice": "₹79,999",
+    "pricingNote": "Per Person on Double Sharing Occupancy",
+    "about": "Vietnam is blessed with mountains, emerald-green valleys, limestone karsts, rice terraces and buzzing cities. This all–inclusive package covers Halong Bay cruise, Mekong Delta, Golden Bridge, Hoi An, Sapa vibes, and Vietnam’s rich culture from north to south."
+  },
+  {
+    "id": "bali-inside-out-exploration",
+    "slug": "bali-inside-out-exploration",
+    "name": "Bali Inside & Out Exploration",
+    "location": "Kuta & Ubud",
+    "duration": "6 Days / 5 Nights",
+    "tagline": "Island vibes, blue waters, temples, waterfalls & sunsets.",
+    "shortDescription": "A complete Bali experience including beaches, temples, Bali swing, volcano views, waterfalls and Nusa Penida.",
+    "description": "Bali is world–famous for its beaches, waterfalls, temples, rice terraces and nightlife. This package covers Tanah Lot, Uluwatu, water sports, Nusa Penida, Ubud, volcano viewpoints and iconic Bali Swing.",
+    "highlights": [
+      "Day 1: Arrival + Kuta Beach + Local Markets",
+      "Day 2: Water Sports + Uluwatu Temple + Kecak Fire Dance",
+      "Day 3: Nusa Penida (Kelingking + Broken Beach + Angel's Billabong)",
+      "Day 4: Kintamani Volcano + Tegalalang Rice Terraces + Bali Swing",
+      "Day 5: Ubud Palace + Waterfalls + Café Hopping",
+      "Day 6: Departure from Bali",
+      "Starting Price: ₹34,999",
+      "Pricing Note: Per Person on Double Sharing Occupancy"
+    ],
+    "bestTime": "April to October",
+    "theme": "beach, adventure, waterfalls, culture",
+    "image": "/destinations/bali-inside-out-exploration.jpg",
+    "startingPrice": "₹34,999",
+    "pricingNote": "Per Person on Double Sharing Occupancy",
+    "about": "Bali is world–famous for its beaches, waterfalls, temples, rice terraces and nightlife. This package covers Tanah Lot, Uluwatu, water sports, Nusa Penida, Ubud, volcano viewpoints and iconic Bali Swing."
+  },
+  {
+    "id": "almaty-kazakhstan-exploration",
+    "slug": "almaty-kazakhstan-exploration",
+    "name": "Kazakhstan Almaty Combo Exploration",
+    "location": "Almaty",
+    "duration": "5 Days / 4 Nights",
+    "tagline": "Snow peaks, alpine lakes, culture & stunning landscapes.",
+    "shortDescription": "A scenic Almaty tour covering mountains, ski resorts, lakes, cultural sites, markets and panoramic viewpoints.",
+    "description": "Almaty, the cultural hub of Kazakhstan, is known for its snow–capped peaks, alpine lakes, ski resorts and vibrant city life. This package includes Shymbulak Ski Resort, Kok Tobe Hill, Big Almaty Lake, Green Bazaar and heritage architecture.",
+    "highlights": [
+      "Day 1: Arrival + City Orientation Tour",
+      "Day 2: Shymbulak Ski Resort + Gondola Ride",
+      "Day 3: Big Almaty Lake + Falcon Show",
+      "Day 4: Kok Tobe Hill + Green Bazaar + Chocolate Market",
+      "Day 5: Departure from Almaty",
+      "Starting Price: ₹39,999",
+      "Pricing Note: Per Person on Double Sharing Occupancy"
+    ],
+    "bestTime": "May, July, September & January",
+    "theme": "mountains, snow, culture, adventure",
+    "image": "/destinations/almaty-kazakhstan-exploration.jpg",
+    "startingPrice": "₹39,999",
+    "pricingNote": "Per Person on Double Sharing Occupancy",
+    "about": "Almaty, the cultural hub of Kazakhstan, is known for its snow–capped peaks, alpine lakes, ski resorts and vibrant city life. This package includes Shymbulak Ski Resort, Kok Tobe Hill, Big Almaty Lake, Green Bazaar and heritage architecture."
+  }
+]
+
+
